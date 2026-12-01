@@ -52,9 +52,14 @@ Before generating, read:
 
 **Style Anchor Strategy**:
 - Bundled canonical style anchors live in `./examples/`:
-  - [v1-wolfcut-glimpse.jpg](./examples/v1-wolfcut-glimpse.jpg) — Wolf-cut over-the-shoulder downward glance (sharp layered ink, high collar).
-  - [v2-short-profile.jpg](./examples/v2-short-profile.jpg) — Short swept-back undercut 3/4 profile (strong diagonal face shadow, crisp jawline).
-  - [v3-long-frontal.jpg](./examples/v3-long-frontal.jpg) — Tousled long layered bangs half-covering one eye, chin-up near-frontal gaze.
+  - *Pure Monochrome anchors*:
+    - [v1-wolfcut-glimpse.jpg](./examples/v1-wolfcut-glimpse.jpg) — Wolf-cut over-the-shoulder downward glance (sharp layered ink, high collar).
+    - [v2-short-profile.jpg](./examples/v2-short-profile.jpg) — Short swept-back undercut 3/4 profile (strong diagonal face shadow, crisp jawline).
+    - [v3-long-frontal.jpg](./examples/v3-long-frontal.jpg) — Tousled long layered bangs half-covering one eye, chin-up near-frontal gaze.
+  - *Single-Color Accent anchors (Crimson Eyes)*:
+    - [v4-crimson-female-profile.jpg](./examples/v4-crimson-female-profile.jpg) — Sharp aloof female 3/4 profile, diagonal grey cheek shadow, crimson irises.
+    - [v5-crimson-female-frontal.jpg](./examples/v5-crimson-female-frontal.jpg) — Enigmatic long-haired female chin-up frontal, half-covered eye, crimson irises.
+    - [v6-crimson-youth-glimpse.jpg](./examples/v6-crimson-youth-glimpse.jpg) — Cool detached youth over-the-shoulder glance, fine neck hatching, crimson irises.
 - When generating without a user-uploaded style reference (or when transferring ONLY pose/expression from a photo or colored image into this skill's signature monochrome ink style), pass the closest bundled example path from `./examples/` as the **style anchor** alongside any user reference (explicitly stating which image governs style vs. pose/expression).
 
 ---
@@ -78,7 +83,7 @@ Read and visually inspect **every** generated image (e.g., via `read_file`) befo
 3. **Purity compliance**: If the user requested zero accessories / minimalist framing, verify no stray earrings, glasses, necklaces, scars, text, watermarks, or manga panel frames crept in.
 4. **Anatomy & gaze**: Sharp, emotionally resonant eyes; natural neck/shoulder alignment; clean ear and jawline contours.
 5. **Safe-zone framing**:
-   - `1:1 Avatar`: Head and eyes centered comfortably inside the inscribed circular crop safe zone with generous breathing space above hair tips.
+   - `1:1 Avatar`: Head and eyes centered cleanly inside the inscribed circular crop safe zone with clear white breathing space above the hair crown (never awkwardly clipping the top of the head; if headroom is already clean and unclipped at ~4–12%, approve without burning extra retries).
    - `9:16 Wallpaper`: Upper ~28–35% of canvas reserved as clean negative space for the lock-screen clock/date; character anchored cleanly in the middle-to-lower two-thirds.
 6. **Reference fidelity (Path A)**: Confirm requested elements (pose, expression, or style) actually match the user's reference rather than drifting.
 

@@ -8,9 +8,17 @@
 
 ## ✨ Gallery / 实测样张
 
+### Pure Monochrome Mode · 纯黑白极简模式
+
 | V1 · 利落狼尾 × 冷冽回眸 | V2 · 短发半背头 × 3/4 侧颜光影 | V3 · 长碎发半遮眼 × 微抬下巴近景 |
 | :---: | :---: | :---: |
 | ![Wolf-Cut Over-the-Shoulder](skills/monochrome-manga-studio/examples/v1-wolfcut-glimpse.jpg) | ![Short Swept-Back 3/4 Profile](skills/monochrome-manga-studio/examples/v2-short-profile.jpg) | ![Half-Covered Eye Chin-Up Frontal](skills/monochrome-manga-studio/examples/v3-long-frontal.jpg) |
+
+### Single-Color Accent Mode · 黑白 + 深红瞳孔点睛模式
+
+| V4 · 飒爽冷感御姐 × 3/4 侧颜 | V5 · 冷艳长发女性 × 微抬下巴近景 | V6 · 清冷厌世少年 × 侧身回眸 |
+| :---: | :---: | :---: |
+| ![Crimson Eye Aloof Female Profile](skills/monochrome-manga-studio/examples/v4-crimson-female-profile.jpg) | ![Crimson Eye Aloof Female Frontal](skills/monochrome-manga-studio/examples/v5-crimson-female-frontal.jpg) | ![Crimson Eye Cool Youth Glimpse](skills/monochrome-manga-studio/examples/v6-crimson-youth-glimpse.jpg) |
 
 ---
 
@@ -21,7 +29,7 @@
   - **问答定制 (Questionnaire-Driven)**：无参考图时通过 1–2 轮轻量多选题，快速锁定尺寸、黑白/单色点睛、性别与气场、发型与画面纯净度。
   - **极速直出 (Fast-Track)**：用户一次性写清需求时自动跳过冗长问答，直接出图。
 - **双画幅安全区构图 (Format Safe-Zone Geometry)**
-  - `1:1` 社交头像：专为微信 / X / Discord / B 站 / 小红书方形及内切圆形裁切居中优化。
+  - `1:1` 社交头像：专为微信 / X / Discord / GitHub / B 站 / 小红书方形及内切圆形裁切居中优化。
   - `9:16` 手机壁纸：顶部预留 ~32% 纯白极简负空间，确保锁屏时钟与组件清晰不遮挡。
 - **双色彩美学模式 (Dual Monochrome Modes)**
   - **纯黑白高对比 (Pure Monochrome)**：纯粹黑墨、纯白原稿底色与极克制冷灰阴影，零多余杂色。
@@ -38,15 +46,15 @@
 将本仓库克隆或安装到 Antigravity 全局插件目录即可在所有对话中自动生效：
 
 ```bash
-# Option A: Install via Antigravity CLI (after publishing to GitHub)
-agy plugin install https://github.com/<your-username>/monochrome-manga-studio
+# Option A: Install via Antigravity CLI
+agy plugin install https://github.com/tanxiang0509-oss/monochrome-manga-studio
 
 # Option B: Manual clone to global plugins directory
 # macOS / Linux:
-git clone https://github.com/<your-username>/monochrome-manga-studio.git ~/.gemini/config/plugins/monochrome-manga-studio
+git clone https://github.com/tanxiang0509-oss/monochrome-manga-studio.git ~/.gemini/config/plugins/monochrome-manga-studio
 
 # Windows (PowerShell):
-git clone https://github.com/<your-username>/monochrome-manga-studio.git "$HOME\.gemini\config\plugins\monochrome-manga-studio"
+git clone https://github.com/tanxiang0509-oss/monochrome-manga-studio.git "$HOME\.gemini\config\plugins\monochrome-manga-studio"
 ```
 
 ### 2. Project-Level Installation / 仅在单个项目启用
@@ -61,7 +69,7 @@ cp -r skills/monochrome-manga-studio /path/to/your-project/.agents/skills/
 本仓库遵循开放的 `skills/<skill-name>/SKILL.md` 目录结构，也可直接用于支持 Agent Skills 规范的其他 AI 编程/创作工具（如 Claude Code、Cursor、Gemini CLI 等）：
 
 ```bash
-npx skills add <your-username>/monochrome-manga-studio
+npx skills add tanxiang0509-oss/monochrome-manga-studio
 ```
 
 ---
@@ -96,13 +104,16 @@ monochrome-manga-studio/
         │   ├── prompt-templates.md            # Modular prompts (1:1, 9:16, ref-transfer)
         │   └── intake-questions.md            # Dual-path interactive intake question bank
         └── examples/
-            ├── v1-wolfcut-glimpse.jpg         # Canonical style anchor 1
-            ├── v2-short-profile.jpg           # Canonical style anchor 2
-            └── v3-long-frontal.jpg            # Canonical style anchor 3
+            ├── v1-wolfcut-glimpse.jpg         # Pure B&W anchor 1 (Wolf-cut glimpse)
+            ├── v2-short-profile.jpg           # Pure B&W anchor 2 (Short hair 3/4 profile)
+            ├── v3-long-frontal.jpg            # Pure B&W anchor 3 (Half-covered eye frontal)
+            ├── v4-crimson-female-profile.jpg  # Crimson accent anchor 1 (Aloof female profile)
+            ├── v5-crimson-female-frontal.jpg  # Crimson accent anchor 2 (Aloof female frontal)
+            └── v6-crimson-youth-glimpse.jpg   # Crimson accent anchor 3 (Cool youth glimpse)
 ```
 
 ---
 
 ## 📄 License
 
-Released under the [MIT License](./LICENSE). Feel free to fork, remix, and customize for your own manga aesthetic!
+Released under the [MIT License](./LICENSE) © 2026 [tanxiang0509-oss](https://github.com/tanxiang0509-oss). Feel free to fork, remix, and customize for your own manga aesthetic!

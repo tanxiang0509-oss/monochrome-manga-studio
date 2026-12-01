@@ -17,7 +17,7 @@ Raw hand-drawn Japanese seinen manga ink illustration matching the expressive ro
 
 ### A. 1:1 Square / Circular Avatar
 ```text
-1:1 square high-resolution head-and-shoulders anime avatar portrait, cleanly centered with 12–15% pure stark white breathing margin above the hair tips so it frames cleanly inside both square and circular profile crops. Anchored cleanly at the bottom edge by a minimalist solid-black structured high-collar coat or turtleneck silhouette drawn with rough expressive ink contours.
+1:1 square high-resolution medium-close bust anime avatar portrait, camera zoomed out slightly so the entire hair crown and spiky tips sit comfortably inside the canvas with clear pure stark white breathing space above the head (never touching or clipping the top edge), cleanly centered for both square and inscribed circular profile crops. Anchored cleanly at the bottom edge by a minimalist solid-black structured high-collar coat or turtleneck silhouette drawn with rough expressive ink contours.
 ```
 
 ### B. 9:16 Vertical Phone Wallpaper
