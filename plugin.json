@@ -1,0 +1,23 @@
+{
+  "name": "monochrome-manga-studio",
+  "displayName": "黑白漫画角色工坊 · Monochrome Manga Studio",
+  "version": "1.0.0",
+  "description": "极简高对比黑白日漫角色工坊：支持交互式问卷定制与参考图驱动出图（借姿势/表情/构图/画风），覆盖 1:1 社交头像与 9:16 手机壁纸，支持纯黑白与黑白单色点睛双模式，并内置并行多版生成、视觉质检与轮播对比展示流程。",
+  "suggestedPrompts": [
+    "帮我定制一个极简黑白日漫风头像，可以问我几个问题",
+    "参考我发的这张图的姿势和眼神，帮我画三版黑白高对比漫画头像",
+    "给我做一张 9:16 黑白漫画风冷酷少年手机壁纸，瞳孔加一点深红点睛"
+  ],
+  "author": {
+    "name": "Your Name"
+  },
+  "license": "MIT",
+  "keywords": [
+    "antigravity-skill",
+    "agent-skills",
+    "anime-avatar",
+    "monochrome-manga",
+    "character-design",
+    "image-generation"
+  ]
+}
